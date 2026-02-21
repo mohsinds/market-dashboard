@@ -18,7 +18,7 @@ A **production-grade Next.js stock market dashboard** demonstrating modern React
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/market-dashboard.git
+git clone https://github.com/mohsinds/market-dashboard.git
 cd market-dashboard
 
 # Install dependencies
@@ -856,9 +856,9 @@ You're free to use this project for learning, portfolio building, or as a templa
 
 ## 📬 Questions & Support
 
-- **GitHub Issues:** [Create an issue](https://github.com/yourusername/market-dashboard/issues)
-- **Discussions:** [Start a discussion](https://github.com/yourusername/market-dashboard/discussions)
-- **Email:** your.email@example.com
+- **GitHub Issues:** [Create an issue](https://github.com/mohsinds/market-dashboard/issues)
+- **Discussions:** [Start a discussion](https://github.com/mohsinds/market-dashboard/discussions)
+- **Email:** mohsin.mr@gmail.com
 
 ---
 
